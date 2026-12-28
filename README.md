@@ -28,7 +28,7 @@
 | **Motor Libre** | Driving game with an engine and suspension workshop, made in Godot | Test build |
 | **AI documentary studio** | Desktop app that turns a topic into a narrated 1080p documentary, without API keys | Private build |
 
-**Lockhart is private for now.** If you want to collaborate, [get in touch](https://github.com/ordasin/ordasin/issues/new?title=Lockhart) and tell me what you work on.
+**Lockhart is private for now.** If you want to collaborate, write to [misterios903@proton.me](mailto:misterios903@proton.me?subject=Lockhart) and tell me what you work on.
 
 I also tune community compatibility layers for AMD Radeon cards. My test bench is an RX 6600.
 
@@ -42,7 +42,7 @@ I also tune community compatibility layers for AMD Radeon cards. My test bench i
 
 - **[RIFT](https://github.com/ordasin/rift)**: navegador gaming en Rust, con toda la interfaz nativa. Pausa las pestañas ocultas mientras juegas y saca los vídeos a una ventana flotante. [Descargar](https://github.com/ordasin/rift/releases/latest)
 - **[ORDASIN VI](https://github.com/ordasin/ordasin-vi)**: launcher a pantalla completa en C# y HLSL. Gestiona los mods, encuentra el que falla y se cierra al empezar a jugar.
-- **Lockhart**: capa de compatibilidad en Rust y Vulkan. Llega al mundo 3D a unos 2 FPS; todavía no es jugable. **De momento es privado:** si quieres colaborar, [contáctame](https://github.com/ordasin/ordasin/issues/new?title=Lockhart) y cuéntame en qué trabajas.
+- **Lockhart**: capa de compatibilidad en Rust y Vulkan. Llega al mundo 3D a unos 2 FPS; todavía no es jugable. **De momento es privado:** si quieres colaborar, escríbeme a [misterios903@proton.me](mailto:misterios903@proton.me?subject=Lockhart) y cuéntame en qué trabajas.
 - **ordasinAI**, **Motor Libre** y un **estudio de documentales con IA**: en el taller.
 
 ¿Un fallo o una idea? Abre un *issue* en [RIFT](https://github.com/ordasin/rift/issues) o en [ORDASIN VI](https://github.com/ordasin/ordasin-vi/issues).
