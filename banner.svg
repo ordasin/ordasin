@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="ordasin: native Windows software for gaming">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d12"/><stop offset="1" stop-color="#17090d"/></linearGradient>
+<linearGradient id="hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset=".5" stop-color="#ff3b30"/><stop offset="1" stop-color="#7a0f1c"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#ff3b30" stop-opacity=".55"/><stop offset="1" stop-color="#ff3b30" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="1280" height="360" rx="20"/></clipPath>
+</defs>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+.glow{animation:breathe 5s ease-in-out infinite}
+.shard{animation:drift 6s ease-in-out infinite alternate}
+.line{animation:run 7s linear infinite}
+@keyframes breathe{50%{opacity:.55}}
+@keyframes drift{to{transform:translate(var(--x),var(--y))}}
+@keyframes run{from{stroke-dashoffset:900}to{stroke-dashoffset:0}}
+@media (prefers-reduced-motion:reduce){.glow,.shard,.line{animation:none}}
+</style>
+<g clip-path="url(#card)"><rect width="1280" height="360" fill="url(#bg)"/>
+<ellipse class="glow" cx="985" cy="180" rx="330" ry="260" fill="url(#glow)"/>
+<path class="line" style="animation-delay:-0.0s" d="M1128 34h57l16 -16h142" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-0.7s" d="M1111 70h64l16 -16h161" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-1.4s" d="M1093 106h31l16 -16h78" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-2.1s" d="M1075 142h61l16 -16h153" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-2.8s" d="M1058 178h76l16 -16h189" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-3.5s" d="M1040 214h28l16 -16h69" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-4.2s" d="M1022 250h68l16 16h171" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-4.9s" d="M1005 286h31l16 -16h77" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<path class="line" style="animation-delay:-5.6s" d="M987 322h33l16 16h83" fill="none" stroke="#ff5a4d" stroke-opacity=".42" stroke-width="1.5" stroke-dasharray="70 30"/>
+<polygon points="1087,-10 1031,62 1049,104 968,168 992,214 925,286 945,318 910,372 914,372 959,318 951,286 1032,214 1016,168 1079,104 1049,62 1093,-10" fill="url(#hot)"/>
+<polygon class="shard" style="--x:-13px;--y:-5px;animation-delay:-0.0s" points="941,46 930,49 929,36" fill="#3a141b"/>
+<polygon class="shard" style="--x:13px;--y:-7px;animation-delay:-0.4s" points="1130,92 1109,95 1111,73" fill="#ff3b30"/>
+<polygon class="shard" style="--x:-8px;--y:-7px;animation-delay:-0.8s" points="905,205 886,211 889,193" fill="#3a141b"/>
+<polygon class="shard" style="--x:11px;--y:-8px;animation-delay:-1.2s" points="1097,237 1083,245 1085,228" fill="#ff3b30"/>
+<polygon class="shard" style="--x:6px;--y:-8px;animation-delay:-1.6s" points="1028,302 1009,308 1008,283" fill="#3a141b"/>
+<polygon class="shard" style="--x:9px;--y:-5px;animation-delay:-2.0s" points="1037,341 1013,343 1016,320" fill="#b3202b"/>
+<polygon class="shard" style="--x:11px;--y:2px;animation-delay:-2.4s" points="1130,92 1121,96 1121,85" fill="#ff8a75"/>
+<polygon class="shard" style="--x:-7px;--y:4px;animation-delay:-2.8s" points="1018,83 1008,84 1007,74" fill="#3a141b"/>
+<polygon class="shard" style="--x:13px;--y:3px;animation-delay:-3.2s" points="1055,205 1033,207 1040,186" fill="#ff8a75"/>
+<polygon class="shard" style="--x:5px;--y:-6px;animation-delay:-3.6s" points="1107,193 1091,203 1089,183" fill="#ff3b30"/>
+<polygon class="shard" style="--x:-10px;--y:6px;animation-delay:-4.0s" points="845,264 831,272 833,254" fill="#ff3b30"/>
+<polygon class="shard" style="--x:-7px;--y:7px;animation-delay:-4.4s" points="867,344 850,353 850,331" fill="#ff3b30"/>
+<polygon class="shard" style="--x:-9px;--y:7px;animation-delay:-4.8s" points="945,78 934,80 937,68" fill="#3a141b"/>
+<polygon class="shard" style="--x:-8px;--y:-2px;animation-delay:-5.2s" points="997,102 976,107 982,85" fill="#ff8a75"/>
+<polygon class="shard" style="--x:-10px;--y:5px;animation-delay:-5.6s" points="945,200 928,210 927,189" fill="#3a141b"/>
+<polygon class="shard" style="--x:12px;--y:2px;animation-delay:-6.0s" points="1062,209 1053,212 1055,202" fill="#ff3b30"/>
+<text x="64" y="168" font-size="104" font-weight="800" letter-spacing="-3" fill="#f7f5f6">ordasin</text>
+<text x="69" y="220" font-size="29" font-weight="600" fill="#ff8a7d">Native Windows software for gaming</text>
+<text x="69" y="262" font-size="22" fill="#b9b3ba">Rust, C#, Vulkan. Low level, low overhead.</text>
+</g></svg>

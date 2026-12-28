@@ -1,0 +1,46 @@
+<p align="center"><img src="banner.svg" width="100%" alt="ordasin: native Windows software for gaming"></p>
+
+**I build native Windows software that stays out of the way while you play:** a browser, a launcher and, underneath, a compatibility layer that translates console GPU work to Vulkan. [Español abajo](#español)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ordasin/rift"><img src="https://raw.githubusercontent.com/ordasin/rift/main/docs/inicio08.png" alt="RIFT start page with the Aurora theme"></a>
+<h3><a href="https://github.com/ordasin/rift">RIFT</a></h3>
+<b>Gaming browser in Rust.</b> The whole interface is native Win32, with no web UI. It pauses hidden tabs while you play, floats videos over the game and draws at your monitor's refresh rate. 10 languages.
+<br><br><a href="https://github.com/ordasin/rift/releases/latest"><b>Download for Windows</b></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ordasin/ordasin-vi"><img src="https://raw.githubusercontent.com/ordasin/ordasin-vi/HEAD/img/storm.png" alt="ORDASIN VI main menu during a storm"></a>
+<h3><a href="https://github.com/ordasin/ordasin-vi">ORDASIN VI</a></h3>
+<b>Full-screen game launcher in C# and HLSL.</b> The sea, sky and city are drawn live by your GPU. It manages mods, finds the one that crashes your game, and closes itself when you press Play.
+<br><br><a href="https://github.com/ordasin/ordasin-vi#readme"><b>See it running</b></a>
+</td>
+</tr>
+</table>
+
+### In the workshop
+
+| Project | What it is | Status |
+|---|---|---|
+| **Lockhart** | Compatibility layer in Rust: loader, kernel emulation, and shader and GPU translation to Vulkan | Reaches the 3D world at about 2 FPS. Not playable yet |
+| **ordasinAI** | Local workspace for AI agents on Windows, with approvals and MCP servers | First version |
+| **Motor Libre** | Driving game with an engine and suspension workshop, made in Godot | Test build |
+| **AI documentary studio** | Desktop app that turns a topic into a narrated 1080p documentary, without API keys | Private build |
+
+I also tune community compatibility layers for AMD Radeon cards. My test bench is an RX 6600.
+
+**Works with:** Rust · C# · HLSL · Vulkan · Win32 · WebView2 · Python · TypeScript
+
+---
+
+## Español
+
+**Hago programas nativos para Windows que no estorban mientras juegas:** un navegador, un launcher y, por debajo, una capa de compatibilidad que traduce el trabajo de la GPU de consola a Vulkan.
+
+- **[RIFT](https://github.com/ordasin/rift)**: navegador gaming en Rust, con toda la interfaz nativa. Pausa las pestañas ocultas mientras juegas y saca los vídeos a una ventana flotante. [Descargar](https://github.com/ordasin/rift/releases/latest)
+- **[ORDASIN VI](https://github.com/ordasin/ordasin-vi)**: launcher a pantalla completa en C# y HLSL. Gestiona los mods, encuentra el que falla y se cierra al empezar a jugar.
+- **Lockhart**: capa de compatibilidad en Rust y Vulkan. Llega al mundo 3D a unos 2 FPS; todavía no es jugable.
+- **ordasinAI**, **Motor Libre** y un **estudio de documentales con IA**: en el taller.
+
+¿Un fallo o una idea? Abre un *issue* en [RIFT](https://github.com/ordasin/rift/issues) o en [ORDASIN VI](https://github.com/ordasin/ordasin-vi/issues).
