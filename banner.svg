@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="ordasin: native Windows software for gaming">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" role="img" aria-label="ordasin: compatibility layers and emulation">
 <defs>
 <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d0d12"/><stop offset="1" stop-color="#17090d"/></linearGradient>
 <linearGradient id="hot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb199"/><stop offset=".5" stop-color="#ff3b30"/><stop offset="1" stop-color="#7a0f1c"/></linearGradient>
@@ -44,6 +44,6 @@ text{font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
 <polygon class="shard" style="--x:-10px;--y:5px;animation-delay:-5.6s" points="945,200 928,210 927,189" fill="#3a141b"/>
 <polygon class="shard" style="--x:12px;--y:2px;animation-delay:-6.0s" points="1062,209 1053,212 1055,202" fill="#ff3b30"/>
 <text x="64" y="168" font-size="104" font-weight="800" letter-spacing="-3" fill="#f7f5f6">ordasin</text>
-<text x="69" y="220" font-size="29" font-weight="600" fill="#ff8a7d">Native Windows software for gaming</text>
-<text x="69" y="262" font-size="22" fill="#b9b3ba">Rust, C#, Vulkan. Low level, low overhead.</text>
+<text x="69" y="220" font-size="29" font-weight="600" fill="#ff8a7d">Compatibility layers and emulation</text>
+<text x="69" y="262" font-size="22" fill="#b9b3ba">Native Windows software for gaming. Rust, C#, Vulkan.</text>
 </g></svg>

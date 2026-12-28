@@ -1,6 +1,6 @@
-<p align="center"><img src="banner.svg" width="100%" alt="ordasin: native Windows software for gaming"></p>
+<p align="center"><img src="banner.svg" width="100%" alt="ordasin: compatibility layers and emulation"></p>
 
-**I build native Windows software that stays out of the way while you play:** a browser, a launcher and, underneath, a compatibility layer that translates console GPU work to Vulkan. [Español abajo](#español)
+**I specialise in compatibility layers and emulation:** getting console software to run on Windows, from loading the executable to translating its GPU work to Vulkan. I also build native tools for playing on PC, a browser and a launcher. [Español abajo](#español)
 
 <table>
 <tr>
@@ -36,7 +36,7 @@ I also tune community compatibility layers for AMD Radeon cards. My test bench i
 
 ## Español
 
-**Hago programas nativos para Windows que no estorban mientras juegas:** un navegador, un launcher y, por debajo, una capa de compatibilidad que traduce el trabajo de la GPU de consola a Vulkan.
+**Mi especialidad son las capas de compatibilidad y los emuladores:** hacer que el software de consola funcione en Windows, desde cargar el ejecutable hasta traducir el trabajo de su GPU a Vulkan. También hago herramientas nativas para jugar en PC: un navegador y un launcher.
 
 - **[RIFT](https://github.com/ordasin/rift)**: navegador gaming en Rust, con toda la interfaz nativa. Pausa las pestañas ocultas mientras juegas y saca los vídeos a una ventana flotante. [Descargar](https://github.com/ordasin/rift/releases/latest)
 - **[ORDASIN VI](https://github.com/ordasin/ordasin-vi)**: launcher a pantalla completa en C# y HLSL. Gestiona los mods, encuentra el que falla y se cierra al empezar a jugar.
