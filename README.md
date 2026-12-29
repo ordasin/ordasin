@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="ordasin: compatibility layers and emulation"></p>
 
-**I specialise in compatibility layers and emulation:** getting console software to run on Windows, from loading the executable to translating its GPU work to Vulkan. I also build native tools for playing on PC, a browser and a launcher. [Español abajo](#español)
+**I specialise in compatibility layers and emulation:** getting console software to run on Windows, from loading the executable to translating its GPU work to Vulkan. I also build native tools for playing on PC, a browser, a launcher and a control panel for Radeon cards. [Español abajo](#español)
 
 <table>
 <tr>
@@ -15,6 +15,16 @@
 <h3><a href="https://github.com/ordasin/ordasin-vi">ORDASIN VI</a></h3>
 <b>Full-screen game launcher in C# and HLSL.</b> The sea, sky and city are drawn live by your GPU. It manages mods, finds the one that crashes your game, and closes itself when you press Play.
 <br><br><a href="https://github.com/ordasin/ordasin-vi#readme"><b>See it running</b></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ordasin/brasa"><img src="https://raw.githubusercontent.com/ordasin/brasa/main/docs/graficos.png" alt="Brasa graphics page with switches for Radeon features"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/ordasin/brasa">Brasa</a></h3>
+<b>Lightweight control panel for AMD Radeon cards, in Rust.</b> Live temperatures, power and clocks, plus switches for Anti-Lag, Boost, Chill and more. A single 5 MB file with no ads and no telemetry. Experimental: tested only on an RX 6600.
+<br><br><a href="https://github.com/ordasin/brasa/releases"><b>Download for Windows</b></a>
 </td>
 </tr>
 </table>
@@ -38,11 +48,12 @@ I also tune community compatibility layers for AMD Radeon cards. My test bench i
 
 ## Español
 
-**Mi especialidad son las capas de compatibilidad y los emuladores:** hacer que el software de consola funcione en Windows, desde cargar el ejecutable hasta traducir el trabajo de su GPU a Vulkan. También hago herramientas nativas para jugar en PC: un navegador y un launcher.
+**Mi especialidad son las capas de compatibilidad y los emuladores:** hacer que el software de consola funcione en Windows, desde cargar el ejecutable hasta traducir el trabajo de su GPU a Vulkan. También hago herramientas nativas para jugar en PC: un navegador, un launcher y un panel para gráficas Radeon.
 
 - **[RIFT](https://github.com/ordasin/rift)**: navegador gaming en Rust, con toda la interfaz nativa. Pausa las pestañas ocultas mientras juegas y saca los vídeos a una ventana flotante. [Descargar](https://github.com/ordasin/rift/releases/latest)
 - **[ORDASIN VI](https://github.com/ordasin/ordasin-vi)**: launcher a pantalla completa en C# y HLSL. Gestiona los mods, encuentra el que falla y se cierra al empezar a jugar.
+- **[Brasa](https://github.com/ordasin/brasa)**: panel ligero para gráficas AMD Radeon, en Rust. Muestra la gráfica en directo y enciende o apaga sus funciones. Experimental, probado solo en una RX 6600. [Descargar](https://github.com/ordasin/brasa/releases)
 - **[Lockhart](https://github.com/ordasin/lockhart)**: capa de compatibilidad en Rust y Vulkan. Llega al mundo 3D a 2 o 3 FPS; todavía no es jugable. **Será público en cuanto esté acabado;** mientras tanto el código es privado y solo iré subiendo [los avances](https://github.com/ordasin/lockhart). Si quieres colaborar, escríbeme a [misterios903@proton.me](mailto:misterios903@proton.me?subject=Lockhart) y cuéntame en qué trabajas.
 - **ordasinAI**, **Motor Libre** y un **estudio de documentales con IA**: en el taller.
 
-¿Un fallo o una idea? Abre un *issue* en [RIFT](https://github.com/ordasin/rift/issues) o en [ORDASIN VI](https://github.com/ordasin/ordasin-vi/issues).
+¿Un fallo o una idea? Abre un *issue* en [RIFT](https://github.com/ordasin/rift/issues), [ORDASIN VI](https://github.com/ordasin/ordasin-vi/issues) o [Brasa](https://github.com/ordasin/brasa/issues).
