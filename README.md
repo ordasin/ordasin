@@ -1,6 +1,6 @@
 <p align="center"><img src="banner.svg" width="100%" alt="ordasin: compatibility layers and emulation"></p>
 
-**I specialise in compatibility layers and emulation:** getting console software to run on Windows, from loading the executable to translating its GPU work to Vulkan. I also build native tools for playing on PC, a browser, a launcher and a control panel for Radeon cards. [Español abajo](#español)
+**I specialise in compatibility layers and emulation:** getting console software to run on Windows, from loading the executable to translating its GPU work to Vulkan. I also build native tools for playing on PC, a browser, a launcher and a control panel for Radeon cards, and [Silex](https://github.com/ordasin/silex), a systems language. [Español abajo](#español)
 
 <table>
 <tr>
@@ -33,6 +33,7 @@
 
 | Project | What it is | Status |
 |---|---|---|
+| **[Silex](https://github.com/ordasin/silex)** | Systems language with Rust-like ownership, a native compiler and a playground | Usable. Async, macros and annotated lifetimes are still missing |
 | **[Lockhart](https://github.com/ordasin/lockhart)** | Compatibility layer in Rust: loader, kernel emulation, and shader and GPU translation to Vulkan | Reaches the 3D world at 2 to 3 FPS. Not playable yet |
 | **ordasinAI** | Local workspace for AI agents on Windows, with approvals and MCP servers | First version |
 | **Motor Libre** | Driving game with an engine and suspension workshop, made in Godot | Test build |
@@ -48,12 +49,13 @@ I also tune community compatibility layers for AMD Radeon cards. My test bench i
 
 ## Español
 
-**Mi especialidad son las capas de compatibilidad y los emuladores:** hacer que el software de consola funcione en Windows, desde cargar el ejecutable hasta traducir el trabajo de su GPU a Vulkan. También hago herramientas nativas para jugar en PC: un navegador, un launcher y un panel para gráficas Radeon.
+**Mi especialidad son las capas de compatibilidad y los emuladores:** hacer que el software de consola funcione en Windows, desde cargar el ejecutable hasta traducir el trabajo de su GPU a Vulkan. También hago herramientas nativas para jugar en PC: un navegador, un launcher y un panel para gráficas Radeon. Y [Silex](https://github.com/ordasin/silex), un lenguaje de sistemas.
 
 - **[RIFT](https://github.com/ordasin/rift)**: navegador gaming en Rust, con toda la interfaz nativa. Pausa las pestañas ocultas mientras juegas y saca los vídeos a una ventana flotante. [Descargar](https://github.com/ordasin/rift/releases/latest)
 - **[ORDASIN VI](https://github.com/ordasin/ordasin-vi)**: launcher a pantalla completa en C# y HLSL. Gestiona los mods, encuentra el que falla y se cierra al empezar a jugar.
 - **[Brasa](https://github.com/ordasin/brasa)**: panel ligero para gráficas AMD Radeon, en Rust. Muestra la gráfica en directo y enciende o apaga sus funciones. Experimental, probado solo en una RX 6600. [Descargar](https://github.com/ordasin/brasa/releases)
+- **[Silex](https://github.com/ordasin/silex)**: lenguaje de sistemas con ownership al estilo de Rust, compilador nativo y playground. Se puede usar; todavía faltan async, macros y lifetimes anotados.
 - **[Lockhart](https://github.com/ordasin/lockhart)**: capa de compatibilidad en Rust y Vulkan. Llega al mundo 3D a 2 o 3 FPS; todavía no es jugable. **Será público en cuanto esté acabado;** mientras tanto el código es privado y solo iré subiendo [los avances](https://github.com/ordasin/lockhart). Si quieres colaborar, escríbeme a [misterios903@proton.me](mailto:misterios903@proton.me?subject=Lockhart) y cuéntame en qué trabajas.
 - **ordasinAI**, **Motor Libre** y un **estudio de documentales con IA**: en el taller.
 
-¿Un fallo o una idea? Abre un *issue* en [RIFT](https://github.com/ordasin/rift/issues), [ORDASIN VI](https://github.com/ordasin/ordasin-vi/issues) o [Brasa](https://github.com/ordasin/brasa/issues).
+¿Un fallo o una idea? Abre un *issue* en [RIFT](https://github.com/ordasin/rift/issues), [ORDASIN VI](https://github.com/ordasin/ordasin-vi/issues), [Brasa](https://github.com/ordasin/brasa/issues) o [Silex](https://github.com/ordasin/silex/issues).
